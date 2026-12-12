@@ -109,17 +109,6 @@ Website: [matrixmonk.com](https://matrixmonk.com/)
 
 ---
 
-## 🎓 Education
-
-| Qualification     | Institution                                   | Year      |
-| ----------------- | --------------------------------------------- | --------- |
-| MCA               | Gandhi Institute for Education and Technology | 2023–2025 |
-| B.Sc. (Chemistry) | Baba Bhairabananda Autonomous College         | 2019–2022 |
-| 12th              | Dharmasala Higher Secondary School            | 2017–2019 |
-| 10th              | Jenapur High School                           | 2016–2017 |
-
----
-
 
 ### 💡 "Code. Learn. Build. Repeat."
 
